@@ -1,0 +1,8 @@
+version: 2
+updates:
+- package-ecosystem: bundler
+  directory: /
+  schedule:
+    interval: cron
+    cronjob: 16 7 * * *
+    timezone: Etc/UTC
